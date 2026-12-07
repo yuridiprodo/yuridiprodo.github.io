@@ -23,3 +23,7 @@ Articoli come questi si riconoscono dal box laterale "Supported by theguardian.o
 Ora, non voglio parlare di Musk, né esprimere pareri sull'USAID, perché significherebbe spostare l'attenzione su argomenti che divisivi e non voglio cadere nel tranello del *divide et impera* con cui ci tengono in pugno dai tempi di Roma. Sono favorevole alla libertà di pensiero: ognuno ha le sue idee, e le mie molto probabilmente non sono neppure così diverse da chi è solito seguire queste pagine.
 
 Il punto piuttosto è un altro: da oggi in poi non si potrà più liquidare tutto questo come complottismo o voci di corridoio. È la prova provata che **il giornalismo è morto**. Perché se la ricerca della verità e il beneficio del dubbio vengono soffocati dal dio denaro, allora non si può più parlare di libertà di espressione, né di democrazia. Dietro la maschera della filantropia si nasconde nient'altro che la propaganda.
+
+![screenshot finanziamenti della Gates Foundation al Guardian](gates-foundation-guardian.jpg)
+
+![descrizione finanziatori del Guardian](guardian-2.jpg)
