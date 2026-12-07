@@ -2,6 +2,23 @@ Una copia di tutto quello che scrivo sui social (principalmente, [Telegram](http
 
 # 2026
 
+## Ospedale e Formula 1
+
+7 dicembre 2026
+
+Come può definirsi *civiltà* quella che demolisce un ospedale pediatrico per far posto a un circuito sportivo? da quand'è che l'intrattenimento vale più del diritto alla salute? Dov'è che stiamo andando, esattamente? Carne viva. Ecco con cosa si sta giocando.
+  
+Copincolla: "Peccato che dove sorgerà il circuito, con tutto quello che gli ruoterà intorno, oggi ci siano case, una parrocchia e un ospedale. Secondo quanto riferito dalla fondazione bergamasca, il governo ha comunicato che il centro verrà demolito e ricostruito altrove, ma per ora non esistono né tempi certi né un piano approvato. L’unica certezza è la scadenza, fissata al 30 dicembre, dopo la quale, stando al racconto del presidente di Augere, Mauro Ferrari, tutto sarà distrutto, chiesa e abitazioni comprese."
+  
+https://www.lindipendente.online/2026/12/05/in-ruanda-per-fare-spazio-alla-formula-1-saranno-demoliti-un-ospedale-e-interi-quartieri/
+
+## Israele e Wikipedia
+30 novembre 2026
+
+Praticamente Israele starebbe cercando di manipolare Wikipedia per riscrivere la storia del proprio paese: d'altronde Wikipedia è la fonte da cui attingono le IA (sic!) che il popolo usa per informarsi (sic!)
+  
+https://techforpalestine.org/wikipedia-report-2026
+
 ## Da diritto di morire a dovere di morire
 11 agosto 2026
 
