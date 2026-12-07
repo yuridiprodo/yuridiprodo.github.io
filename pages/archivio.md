@@ -8,7 +8,7 @@
 
 Dicembre
 
-- [[2026-12-07-giornalismo-morto|Segui i soldi e troverai (ancora) lui]] Non è un'ossessione: semplicemente, siamo circondati da specchi che riflettono lo stesso volto
+- [[2026-12-07-segui-i-soldi|Segui i soldi e troverai (ancora) lui]] Non è un'ossessione: semplicemente, siamo circondati da specchi che riflettono lo stesso volto
 
 Gennaio
 

@@ -1,6 +1,6 @@
 Le ultime cose di cui vi ho parlato:
 
-- [[2026-12-07-giornalismo-morto|Segui i soldi e troverai (ancora) lui]] Non è un'ossessione: semplicemente, siamo circondati da specchi che riflettono lo stesso volto
+- [[2026-12-07-segui-i-soldi|Segui i soldi e troverai (ancora) lui]] Non è un'ossessione: semplicemente, siamo circondati da specchi che riflettono lo stesso volto
 
 - [[2026-06-03-amazon-ai|Dovremmo fare a meno dell'AI di cui pare non possiamo fare a meno]] Il paradosso: oggi scegliamo di vivere a suon di rinunce per alimentare un mostro che domani le renderà normali, togliendoci definitivamente ogni possibilità di scelta
 
